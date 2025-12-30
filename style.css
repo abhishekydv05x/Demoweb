@@ -1,0 +1,234 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+.navbar{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   background-color: #599c87;
+   border-bottom: 2px solid #e5e7eb;
+  margin: 0%;
+  padding: 0px;
+  
+  height: 50px;
+  border-radius: 10px;
+
+
+position: sticky;
+  top: 0;
+  z-index:100;
+  
+  
+
+  
+  }
+.logo{
+   width:auto;
+   height: 90px;
+  margin-top: 20px;
+  
+   object-fit: contain;
+  }
+.navright a{
+   display: inline-flex;
+   align-items: center;
+   gap: 6px;
+   margin-left: 10px;
+   margin-right: 20px;
+  text-decoration: none;
+  color: #111827;
+  font-size: 15px;
+
+  position: relative;
+  transition: color 0.3s ease;
+  
+  }
+.navicon{
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  
+ }
+.navright a:hover{
+   color: #2563eb;
+  }
+.navleft img{
+   margin-left: 0px;
+  }
+
+.nav-right a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: #2563eb;
+  transition: width 0.2s ease;
+}
+
+.nav-right a:hover::after {
+  width: 100%;
+}
+
+
+
+
+
+/* popup background */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+.hidden{
+  display: none;
+  }
+  
+
+/* popup box */
+.modal-content {
+  background: #1c1a18;
+  color: whitesmoke;
+    padding: 30px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 10px 30px rgb(117, 153, 96, 0.2);
+  border-radius: 50px;
+}
+
+
+
+
+.hero{
+   padding: 80px 20px;
+   text-align: center;
+}
+.hero h1{
+   font-size: 2.5rem;
+   margin-bottom: 20px;
+   color: #111827;
+}
+.hero p{
+   max-width: 600px;
+   font-size: 1.2rem;
+   margin: 0 auto 24px;
+   color: #6b7280;
+}
+   
+
+.hero-button{
+   padding: 10px 22px;
+   border:2px solid #000000;;
+   background: transparent;
+    border-radius: 30px;
+   color: #111827;
+   cursor: pointer;
+}
+.hero-button:hover{
+   background-color: #2563eb;
+   color: #ffffff;
+   border: 2px solid #2563eb;
+   transition: 0.3s ease;
+}
+
+
+.cards {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.cards h2 {
+  margin-bottom: 40px;
+}
+
+.card-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+  .card {
+  border: 3px solid #e5e7eb;
+  padding: 30px;
+  max-width: 480px;
+  text-align: left;
+  background: white;
+
+  /* depth */
+  box-shadow: 0px 24px 52px rgba(0, 0, 0, 0.06);
+
+  transition: 
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-16px);
+
+  box-shadow:
+    20px 30px 70px rgba(0, 0, 0, 0.12),
+    0 0px 102px rgba(37, 99, 235, 0.35); /* neon blue glow */
+}
+
+
+
+
+
+#theme-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* manual dark mode */
+.dark {
+  background-color: #0f172a;
+  color: #e5e7eb;
+}
+
+.dark .navbar {
+  background-color: #020617;
+}
+
+.dark .card {
+  background-color: #020617;
+  border-color: #1e293b;
+}
+
+.dark .nav-right a {
+  color: #e5e7eb;
+}
+#theme-toggle{
+  background-color: none;
+  margin-right: 10px;
+  
+  }
+  #theme-toggle:hover{
+     background-color: #2563eb;
+     color: #ffffff;
+     border: 2px solid #2563eb;
+     transition: 0.3s ease;
+     border-radius: 10px;
+    }
+
+
+footer{
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 0 0;
+    width: 100%;
+    bottom: 0;
+}
